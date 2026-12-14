@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>[Name] · Live TCG wireframes</title>
+<meta name="viewport" content="width=1480">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="top-l">
+    <div class="logo-ph">[Name]</div>
+    <div>
+      <div class="t1">Live TCG shopping · wireframes v0.1</div>
+      <div class="t2">From the Crash update call, 11 Dec 2026 · drawn 14 Dec · brand + name not set, everything here is grey on purpose</div>
+    </div>
+  </div>
+  <nav class="secnav">
+    <a href="#flow">00 Flow</a><a href="#lobby">01 Lobby</a><a href="#room">02 Stream room</a><a href="#feed">03 Feed</a><a href="#digital">04 Digital V1</a><a href="#vault">05 Vault</a><a href="#brand">06 Brand slots</a><a href="#q">07 Questions</a>
+  </nav>
+  <div class="legend">
+    <span class="tag grey">From call</span>
+    <span class="tag yel">Our suggestion</span>
+    <button id="notesBtn" class="ghost" title="N">Notes on</button>
+  </div>
+</header>
+
+<main>
+
+<!-- 00 FLOW -->
+<section id="flow">
+  <div class="sh"><span class="num">00</span><h2>Flow</h2><p>Three lanes. Live is our focus. Digital V1 ships first, owned by Ben + Lucas. Feed and new formats come once there are enough streams.</p></div>
+  <div class="stage">
+    <div class="boards">
+      <div class="lanes">
+        <div class="lane">
+          <div class="lane-h"><b>Live</b><span>V2 · ~45 days · agency focus</span></div>
+          <div class="chain">
+            <div class="node">Lobby<small>game modes, stake-style</small></div><i></i>
+            <div class="node">Stream room<small>themed per set</small></div><i></i>
+            <div class="node">Bid on lot<small>timed</small></div><i></i>
+            <div class="node">Win → wheel<small>odds on screen</small></div><i></i>
+            <div class="split">
+              <div class="node">Sealed item<small>UPC / ETB</small></div>
+              <div class="node">Pack opened live<small>real-time values</small></div>
+            </div><i></i>
+            <div class="split">
+              <div class="node">Hits → vault<small>ship yourself</small></div>
+              <div class="node">Bulk → balance<small>auto sell-back</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="lane">
+          <div class="lane-h"><b>Digital packs</b><span>V1 · App Store ASAP · Ben + Lucas</span></div>
+          <div class="chain">
+            <div class="node">Pack shop</div><i></i>
+            <div class="node">Rip<small>instant reveal</small></div><i></i>
+            <div class="node">Card values</div><i></i>
+            <div class="node">Sell back<small>to balance</small></div><i></i>
+            <div class="node">Next pack</div>
+          </div>
+        </div>
+        <div class="lane later">
+          <div class="lane-h"><b>Later</b><span>once volume + duplicate shows exist</span></div>
+          <div class="chain">
+            <div class="node">Vertical feed<small>TikTok-style</small></div>
+            <div class="node">Pack battles live</div>
+            <div class="node">New categories<small>gold · fragrance · fashion</small></div>
+            <div class="node yel">IRL TCG event<small>pitch later</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="note grey"><b>Call</b>Not a hard pivot: same live + chance thesis, moved to live shopping. 100% of the $450k marketing goes to packs.</div>
+      <div class="note grey"><b>Call</b>Only hits get shipped. Bulk goes straight back to balance.</div>
+      <div class="note yel"><b>Us</b>One shared shell for Live and Digital so V1 already carries the new brand and the V2 nav.</div>
+    </aside>
+  </div>
+</section>
+
+<!-- 01 LOBBY -->
+<section id="lobby">
+  <div class="sh"><span class="num">01</span><h2>Lobby / discovery</h2><p>Near-term home. Streams read as game modes, like a casino lobby of live shows. Built so a stream tile opens the iframe player.</p></div>
+  <div class="stage">
+    <div class="boards">
+      <div class="browser w1180">
+        <div class="bbar"><span></span><span></span><span></span><div class="url">[name].tld / lobby</div></div>
+        <div class="app">
+          <aside class="rail">
+            <div class="logo-ph sm">[Name]</div>
+            <div class="rnav">
+              <a class="on">Lobby</a><a>Live now <em>8</em></a><a>Game modes</a><a>Digital packs</a><a>Vault</a><a>Balance</a>
+            </div>
+            <div class="rlab">Categories</div>
+            <div class="rnav">
+              <a class="on">Pokémon</a><a class="off">Gold <em>later</em></a><a class="off">Fragrance <em>later</em></a><a class="off">Fashion <em>later</em></a>
+            </div>
+            <div class="rlab">Schedule</div>
+            <div class="sched">
+              <div><b>19:00</b>Delta Rain set stream</div>
+              <div><b>20:30</b>Pack battle · 4 seats</div>
+              <div><b>22:00</b>Chase box drop</div>
+            </div>
+          </aside>
+          <div class="body">
+            <div class="topbar">
+              <div class="search">Search shows, sets, cards</div>
+              <div class="bal"><span>Balance</span><b>$248.40</b></div>
+              <button class="btn">Deposit</button>
+              <div class="avatar"></div>
+            </div>
+
+            <div class="hero">
+              <div class="video ph-hatch">
+                <div class="live">● LIVE · 1,204</div>
+                <div class="set-hint">studio set · TVs built into the scenery</div>
+                <div class="lower">
+                  <div><b>30th Celebration Spin</b><span>Lot 14 · bid ends 0:08 · high bid $42</span></div>
+                  <div class="odds-chips"><span>1% UPC</span><span>2% ETB</span><span>50% 30th pack</span><span>40% CN pack</span></div>
+                </div>
+              </div>
+              <div class="hero-side">
+                <div class="kicker">Featured show</div>
+                <div class="h">30th Celebration Spin</div>
+                <p class="ph-lines"><i style="width:92%"></i><i style="width:74%"></i></p>
+                <div class="kv"><span>Entry from</span><b>$25</b></div>
+                <div class="kv"><span>Lots tonight</span><b>120</b></div>
+                <div class="kv"><span>Biggest pull today</span><b>$1,840</b></div>
+                <a href="#room" class="btn big">Join stream</a>
+              </div>
+            </div>
+
+            <div class="rowh"><b>Game modes</b><span class="tag grey sm">call: first 6-10 streams = game modes</span><a>All</a></div>
+            <div class="modes" id="modes"></div>
+
+            <div class="rowh"><b>Live now</b><a>All 8</a></div>
+            <div class="live-row" id="liveRow"></div>
+
+            <div class="two">
+              <div>
+                <div class="rowh"><b>Hits right now</b><span class="tag yel sm">suggestion</span></div>
+                <div class="hits" id="hits"></div>
+              </div>
+              <div>
+                <div class="rowh"><b>Rip digital packs</b><span class="tag grey sm">V1</span></div>
+                <div class="dpacks" id="dpacks"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="note grey"><b>Call</b>Discovery feed like stake.com / rainbet.com provider lobbies. Shows like Evolution's Crazy Time / Crazy Coin Flip.</div>
+      <div class="note grey"><b>Call</b>Pokémon first. Category rail is there so gold, perfume and fashion streams slot in later without a redesign.</div>
+      <div class="note yel"><b>Us</b>Game mode tiles carry the odds up front. It sells the show and covers the "chance-based" disclosure early.</div>
+      <div class="note yel"><b>Us</b>"Hits right now" ticker: real pulls with $ value as social proof. Same data powers the stream lower-thirds.</div>
+      <div class="note yel"><b>Us</b>Mode names are placeholders until the name + brand land.</div>
+    </aside>
+  </div>
+</section>
+
+<!-- 02 STREAM ROOM -->
+<section id="room">
+  <div class="sh"><span class="num">02</span><h2>Stream room</h2><p>The core loop, clickable. Bid, win, spin, watch the pack get opened live, decide per card. Step through with the tabs or ← →.</p></div>
+  <div class="stage">
+    <div class="boards">
+      <div class="steps" id="steps"></div>
+      <div class="browser w1180">
+        <div class="bbar"><span></span><span></span><span></span><div class="url">[name].tld / live / 30th-celebration-spin</div></div>
+        <div class="room">
+          <div class="stream">
+            <div class="video big ph-hatch" id="video">
+              <div class="live">● LIVE · 1,204</div>
+              <div class="showname"><b>30th Celebration Spin</b><span>host @rip.ben · cam 1</span></div>
+              <div class="set-hint">studio set · TVs in the scenery show the wheel + odds</div>
+              <div id="overlay" class="overlay"></div>
+            </div>
+            <div class="lotbar" id="lotbar"></div>
+          </div>
+          <aside class="side">
+            <div id="side" class="side-dyn"></div>
+            <div class="chat">
+              <div class="chat-h">Chat <span>1,204</span></div>
+              <div class="chat-log" id="chat"></div>
+              <div class="chat-in">Say something</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="note grey"><b>Call</b>Win the bid → wheel on screen → sealed item, or the pack is opened live with card values in real time, sell back instantly or ship.</div>
+      <div class="note grey"><b>Call</b>Odds example: 1% UPC, 2% ETB, ~50% 30th Celebration pack, ~40% Chinese pack. That leaves 7% undefined.</div>
+      <div class="note grey"><b>Call</b>Centering is what buyers check. Camera has to be good enough to show it.</div>
+      <div class="note yel"><b>Us</b>Close-up "centering cam" as picture-in-picture during the rip, so the main shot stays on the host.</div>
+      <div class="note yel"><b>Us</b>Bulk auto-sells by default, hits wait for a decision. One tap to flip any card.</div>
+      <div class="note yel"><b>Us</b>Anti-snipe: a bid in the last 3s adds 3s. Needs a call from the client.</div>
+    </aside>
+  </div>
+</section>
+
+<!-- 03 FEED -->
+<section id="feed">
+  <div class="sh"><span class="num">03</span><h2>Vertical feed</h2><p>Long-term view, TikTok / Whatnot style. Each item is a live stream in the iframe. Swipe for the next show, bid without leaving it.</p></div>
+  <div class="stage">
+    <div class="boards phones">
+      <div class="phone">
+        <div class="ph-label">Feed item</div>
+        <div class="screen dark">
+          <div class="video full ph-hatch dk">
+            <div class="live">● LIVE · 860</div>
+            <div class="fr-rail"><i></i><i></i><i></i><i></i></div>
+            <div class="fr-bottom">
+              <div class="fr-host"><span class="av"></span><b>@delta.rips</b><em>Follow</em></div>
+              <div class="fr-title">Delta Rain set stream</div>
+              <div class="fr-lot"><span>Lot 31 · Delta Rain pack</span><b>$18</b><em>0:06</em></div>
+              <div class="fr-bid">Bid $19</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="phone">
+        <div class="ph-label">Swipe → next show</div>
+        <div class="screen dark">
+          <div class="video half ph-hatch dk"><div class="live">● LIVE · 860</div></div>
+          <div class="video half ph-hatch dk alt"><div class="live">● LIVE · 2,310</div><div class="fr-peek"><b>Pack battle · 4 seats</b><span>2 seats left · $40</span></div></div>
+        </div>
+      </div>
+      <div class="phone">
+        <div class="ph-label">Bid sheet</div>
+        <div class="screen dark">
+          <div class="video full ph-hatch dk dim"><div class="live">● LIVE · 860</div></div>
+          <div class="sheet">
+            <div class="grab"></div>
+            <div class="sh-row"><span>Lot 31 · Delta Rain pack</span><em>0:06</em></div>
+            <div class="sh-big">$18<small> high bid · @kai</small></div>
+            <div class="sh-btns"><span>+$1</span><span>+$5</span><span>+$10</span><span>Custom</span></div>
+            <div class="fr-bid">Bid $19</div>
+            <div class="sh-odds">Odds · 1% Booster box · 9% ETB · 90% pack</div>
+          </div>
+        </div>
+      </div>
+      <div class="phone">
+        <div class="ph-label">Won → wheel, full screen</div>
+        <div class="screen dark">
+          <div class="video full ph-hatch dk dim"></div>
+          <div class="ph-wheel">
+            <div class="won-k">You won lot 31</div>
+            <div class="mini-wheel"></div>
+            <div class="won-s">Spinning on stream…</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="note grey"><b>Call</b>Two views: discovery feed now, TikTok-style feed long term. Feed wins once shows have duplicates and volume.</div>
+      <div class="note grey"><b>Call</b>Built as an iframe.</div>
+      <div class="note yel"><b>Us</b>Bid pill always in the same thumb spot. Sheet only for custom amounts.</div>
+    </aside>
+  </div>
+</section>
+
+<!-- 04 DIGITAL -->
+<section id="digital">
+  <div class="sh"><span class="num">04</span><h2>Digital packs · V1</h2><p>Ships first on the App Store, on Ben's prototype. We only reskin it in the new brand. The middle phone is clickable.</p></div>
+  <div class="stage">
+    <div class="boards phones">
+      <div class="phone">
+        <div class="ph-label">Pack shop</div>
+        <div class="screen">
+          <div class="ap-top"><div class="logo-ph xs">[Name]</div><div class="bal sm"><b>$248.40</b></div></div>
+          <div class="ap-tabs"><span class="on">Packs</span><span>Live</span><span>Vault</span></div>
+          <div class="shop" id="shop"></div>
+        </div>
+      </div>
+      <div class="phone">
+        <div class="ph-label">Rip + reveal <span class="click">click</span></div>
+        <div class="screen" id="rip"></div>
+      </div>
+      <div class="phone">
+        <div class="ph-label">Balance</div>
+        <div class="screen">
+          <div class="ap-top"><div class="logo-ph xs">[Name]</div></div>
+          <div class="balbig"><span>Balance</span><b id="balBig">$248.40</b><div class="row2"><span class="btn">Deposit</span><span class="btn ghost">Withdraw</span></div></div>
+          <div class="hist-h">Activity</div>
+          <div class="hist" id="hist"></div>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="note grey"><b>Call</b>V1 = digital pack openings only, out on the App Store ASAP. No heavy marketing spend on it.</div>
+      <div class="note grey"><b>Call</b>Cards reveal instantly, value shows, bulk goes to balance, buy the next pack.</div>
+      <div class="note yel"><b>Us</b>Live and Vault tabs exist from day one (Live as "coming soon") so the V2 nav needs no relearning.</div>
+    </aside>
+  </div>
+</section>
+
+<!-- 05 VAULT -->
+<section id="vault">
+  <div class="sh"><span class="num">05</span><h2>Vault + shipping</h2><p>Where hits wait. Ship a batch yourself, or sell back any time at live value.</p></div>
+  <div class="stage">
+    <div class="boards">
+      <div class="browser w1180">
+        <div class="bbar"><span></span><span></span><span></span><div class="url">[name].tld / vault</div></div>
+        <div class="app">
+          <aside class="rail">
+            <div class="logo-ph sm">[Name]</div>
+            <div class="rnav"><a>Lobby</a><a>Live now <em>8</em></a><a>Game modes</a><a>Digital packs</a><a class="on">Vault</a><a>Balance</a></div>
+          </aside>
+          <div class="body">
+            <div class="topbar">
+              <div class="vt-tabs"><span class="on">Hits <em>6</em></span><span>Sealed <em>1</em></span><span>Shipments</span><span>Sold</span></div>
+              <div class="bal"><span>Vault value</span><b>$1,312.00</b></div>
+            </div>
+            <div class="vault">
+              <div class="vgrid" id="vgrid"></div>
+              <div class="ship">
+                <div class="ship-h">Ship selected <em id="shipN">2 cards</em></div>
+                <div class="ship-list" id="shipList"></div>
+                <div class="kv"><span>Address</span><b>Add address</b></div>
+                <div class="kv"><span>Method</span><b>Tracked, sleeved + toploader</b></div>
+                <div class="kv"><span>Shipping</span><b class="ph-val"></b></div>
+                <div class="btn big">Request shipment</div>
+                <p class="fine">Bulk can't be shipped. It's sold back at pull.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="note grey"><b>Call</b>"If you get a hit, you can ship it yourself." Bulk never ships.</div>
+      <div class="note yel"><b>Us</b>Every hit keeps its pull clip (timestamp in the stream) and the centering still. Good for resale and for shareable clips.</div>
+      <div class="note yel"><b>Us</b>Live value next to pull value so holding feels like a choice, not a loss.</div>
+    </aside>
+  </div>
+</section>
+
+<!-- 06 BRAND SLOTS -->
+<section id="brand">
+  <div class="sh"><span class="num">06</span><h2>Brand slots</h2><p>Call: test branding directly inside product UI, not moodboards. These are the three surfaces every direction gets dropped into.</p></div>
+  <div class="stage">
+    <div class="boards">
+      <div class="slots">
+        <div class="slot"><div class="slot-h">Mode tile</div><div class="slot-b"><div class="mode-ph"><div class="ph-hatch thumb"></div><b>[Show name]</b><span>odds · entry · live count</span></div></div><p>Lobby, feed peeks, socials</p></div>
+        <div class="slot"><div class="slot-h">Stream lower-third + wheel</div><div class="slot-b"><div class="ph-hatch lt-ph"><div class="lt-bar"><b>[Lot]</b><span>[timer]</span><span>[high bid]</span></div><div class="mini-wheel lg"></div></div></div><p>On-stream graphics, TVs in the set</p></div>
+        <div class="slot"><div class="slot-h">Card reveal</div><div class="slot-b"><div class="rev-ph"><div class="c"></div><div class="c"></div><div class="c hit"></div></div><b class="rv">$84.20</b></div><p>Digital V1, live reveal, clips</p></div>
+      </div>
+      <div class="dirs">
+        <div class="dir yel"><b>Direction A</b><span>Arcade, evolved. Keeps what the client liked about Crash, less esports.</span></div>
+        <div class="dir yel"><b>Direction B</b><span>Broadcast studio. Show logos, lower-thirds, on-air feel. Leans on the warehouse sets.</span></div>
+        <div class="dir yel"><b>Direction C</b><span>Collector's house. Warmer, calmer, reads well to a more female collectibles ICP.</span></div>
+      </div>
+    </div>
+    <aside class="notes">
+      <div class="note grey"><b>Call</b>Arcade isn't mandatory. Brand must stretch past Pokémon to gold, perfume, fashion.</div>
+      <div class="note grey"><b>Call</b>Old brand was tailored to esports / male. New ICP may lean female.</div>
+      <div class="note grey"><b>Call</b>Name ideas from everyone by Monday, check domains, then a meeting to pick.</div>
+      <div class="note yel"><b>Us</b>Directions A-C are starting points for the brand brainstorm, not picks.</div>
+    </aside>
+  </div>
+</section>
+
+<!-- 07 QUESTIONS -->
+<section id="q">
+  <div class="sh"><span class="num">07</span><h2>Open questions for the client</h2><p>Things the wireframe had to guess.</p></div>
+  <div class="qs">
+    <div class="qcol">
+      <h3>Mechanics</h3>
+      <ol>
+        <li>30th wheel odds add to 93%. What is the other 7%?</li>
+        <li>Is every lot a timed auction, or can some shows be a fixed price spin?</li>
+        <li>Anti-snipe extension on the bid timer, yes or no?</li>
+        <li>Sell-back rate: % of market? Which price source (TCGplayer, Cardmarket, own)?</li>
+        <li>What value makes a card a "hit" that can ship? Fixed, per set, or user choice?</li>
+        <li>"Ship it yourself": user pays shipping per batch, or free over a threshold?</li>
+      </ol>
+    </div>
+    <div class="qcol">
+      <h3>Product</h3>
+      <ol start="7">
+        <li>App only, or web too for V2? The lobby is drawn as web here.</li>
+        <li>Which streaming provider sits in the iframe, and what bid latency is acceptable?</li>
+        <li>Is the Pokémon app its own brand under a parent, or one brand for every category?</li>
+        <li>Pack battles: live seats vs. each other, or vs. the house?</li>
+        <li>Regulation (Lucas): age gate, regions, how the wheel is described for App Store review.</li>
+      </ol>
+    </div>
+    <div class="qcol">
+      <h3>Inputs we need</h3>
+      <ol start="12">
+        <li>Ben's V1 files and prototype link in Slack.</li>
+        <li>Ben's full scope list, through V3.</li>
+        <li>Photos or plans of the warehouse sets.</li>
+        <li>NDA both ways.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
